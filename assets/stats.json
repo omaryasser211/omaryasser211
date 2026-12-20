@@ -1,0 +1,36 @@
+{
+ "repos": 8,
+ "stars": 0,
+ "followers": 1,
+ "following": 0,
+ "commits": 3,
+ "prs": 0,
+ "issues": 0,
+ "contrib": 7,
+ "langs": [
+  [
+   "Python",
+   53.9
+  ],
+  [
+   "TypeScript",
+   37.0
+  ],
+  [
+   "MDX",
+   4.7
+  ],
+  [
+   "HTML",
+   2.2
+  ],
+  [
+   "Jupyter Notebook",
+   0.9
+  ],
+  [
+   "JavaScript",
+   0.9
+  ]
+ ]
+}
